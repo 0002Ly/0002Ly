@@ -12,9 +12,9 @@
 ## 🤎 Sobre mim
 
 Olá, eu sou a **Lyvia Oliveira** 👋
-Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS)** e estou construindo meu futuro em tecnologia, estudando e praticando desenvolvimento web.
+Sou formanda em **Análise e Desenvolvimento de Sistemas (ADS)** e estou construindo meu futuro em tecnologia, praticando desenvolvimento web.
 
-- 🌱 Estudando e praticando **desenvolvimento web**
+- 🌱 Praticando **desenvolvimento web**
 - 💻 Organizando meus **projetos** e minha evolução em ADS
 - 🎓 Participante do **GO.IA Fest 2026**
 - ✨ **Presença, foco e evolução**
